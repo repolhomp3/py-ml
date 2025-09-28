@@ -2,6 +2,10 @@
 
 A collection of Python scripts for running and benchmarking various language models, with a focus on Mistral-7B inference using llama-cpp-python.
 
+## Architecture
+
+![Architecture Diagram](architecture-diagram.png)
+
 ## Features
 
 - **Mistral-7B Inference**: Run inference with the Mistral-7B-Instruct model using GGUF format
